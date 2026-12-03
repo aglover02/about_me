@@ -27,7 +27,7 @@ color-scheme:light;
 --w3-heading-font-family:"Segoe UI",Arial,sans-serif;
 --w3-font-size:15px;
 --w3-line-height:1.5;
---w3-content-max-width:980px;
+--body-max-width:980px;
 --w3-page-bg:#fff;
 --w3-text-color:#000;
 --w3-surface:#fff;
@@ -494,11 +494,11 @@ display:table
 .w3-stretch{
     margin-inline:-16px
 }
-.w3-content,.w3-auto{
+.body,.w3-auto{
     margin-inline:auto
 }
-.w3-content{
-    max-width:var(--w3-content-max-width)
+.body{
+    max-width:var(--body-max-width)
 }
 .w3-auto{
     max-width:1140px
@@ -611,7 +611,7 @@ display:table
 .w3-bottom{
     bottom:0
 }
-.w3-content > .w3-top,.w3-content > .w3-bottom {
+.body > .w3-top,.body > .w3-bottom {
     left:0;
     right:0;
     max-width:inherit;
